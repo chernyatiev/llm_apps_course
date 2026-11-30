@@ -18,6 +18,7 @@
 | [Занятие 3](lesson_3/) | От обёртки к агенту: системный промпт, история диалога, prompt-инъекции и защита, наивный RAG, tool calling вручную и анонс LangGraph | презентация, ноутбуки (GigaChat и AITunnel), [видео](https://vimeo.com/1246963521) |
 | [Занятие 4](lesson_4/) | Управление потоком исполнения: маршрутизация через if-else, явный граф (свой мини-движок на networkx), checkpointer и подтверждение человеком, ReAct-цикл и выбор архитектуры | презентация, ноутбуки (GigaChat и AITunnel), [видео](https://vimeo.com/1248930324) |
 | [Занятие 5](lesson_5/) | Безопасность LLM-приложений: jailbreak и DAN, прямые и косвенные prompt-инъекции, риски инструментов, policy gate, минимальные права, human-in-the-loop и red-team тесты на MiniGraph | презентация, ноутбук (AITunnel) |
+| [Занятие 6](lesson_6/) | Качественный RAG: лексический и семантический поиск, чанкинг, гибридная выдача с RRF, проверяемые источники, отказ при нехватке контекста, метрики Recall@3 и MRR, защита от инъекций в документах | [презентация](<lesson_6/Занятие 6 — RAG от поиска до проверяемого ответа.pptx>), [ноутбук](lesson_6/rag_quality_aitunnel.ipynb) (AITunnel) |
 
 *Программа будет пополняться по мере выхода новых занятий.*
 
@@ -33,6 +34,7 @@
 | Занятие 4 | Управление потоком исполнения — GigaChat | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chernyatiev/llm_apps_course/blob/main/lesson_4/flow_control_gigachat.ipynb) |
 | Занятие 4 | Управление потоком исполнения — AITunnel | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chernyatiev/llm_apps_course/blob/main/lesson_4/flow_control_aitunnel.ipynb) |
 | Занятие 5 | Безопасность LLM-приложений — AITunnel | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chernyatiev/llm_apps_course/blob/main/lesson_5/llm_security_aitunnel.ipynb) |
+| Занятие 6 | RAG: поиск, проверяемый ответ и оценка качества — AITunnel | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/chernyatiev/llm_apps_course/blob/main/lesson_6/rag_quality_aitunnel.ipynb) |
 
 ## Как работать с материалами
 
@@ -45,6 +47,6 @@
    - **GigaChat** (бесплатный тариф Freemium);
    - **AITunnel** (агрегатор с доступом к разным моделям).
 
-   Для пятого занятия используется вариант с AITunnel.
+   Для пятого и шестого занятий используется вариант с AITunnel. В шестом занятии эмбеддинги вычисляются локальной моделью, а AITunnel используется для генерации ответа по найденному контексту.
 
    Ключ API храните в переменных окружения или секретах Colab. Не коммитьте его в репозиторий.
